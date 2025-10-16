@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚲ 畢業前的回憶</title>
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+    <style>
+        /* 保持原有樣式 */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0 auto;
+            max-width: 800px;
+            padding: 20px;
+        }
+        h1, h2, h3 {
+            color: #333;
+        }
+        .menu-container {
+            border: 1px dashed #7499f5;
+            padding: 15px;
+            margin: 20px 0;
+            background-color: #eaf1ff;
+        }
+        .menu-link-item {
+            display: block;
+            padding: 5px 0;
+        }
+        .menu-link {
+            font-size: 1.1em;
+            color: #007bff;
+            text-decoration: none;
+        }
+        .menu-link:hover {
+            color: #e91e63;
+            text-decoration: underline;
+        }
+        .content-header {
+            margin-top: 50px;
+            padding-top: 20px;
+            color: #333;
+            border-top: 1px solid #ddd;
+        }
+
+        /* 終點線 CSS 樣式 */
+        .ending-section {
+            padding: 50px 20px;
+            background-color: #f4f7f6; 
+            text-align: center;
+        }
+        .ending-title {
+            color: #4a4a4a;
+            font-size: 2.5em;
+            border-bottom: 3px solid #7499f5;
+            display: inline-block;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .farewell-text {
+            max-width: 600px;
+            margin: 0 auto 30px auto;
+            line-height: 1.8;
+            color: #666;
+            font-style: italic;
+        }
+        .signature {
+            font-weight: bold;
+            color: #007bff;
+        }
+        .to-be-continued {
+            margin-top: 40px;
+            font-size: 1.5em;
+            letter-spacing: 2px;
+            color: #e91e63;
+        }
+
+        /* IG 連結區塊樣式 */
+        .social-link-footer {
+            margin-top: 50px;
+            padding: 20px;
+            border-top: 2px dashed #ccc;
+            text-align: center;
+        }
+        .social-link-footer a {
+            font-size: 1.2em;
+            color: #E1306C; /* Instagram 品牌色 */
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .social-link-footer a:hover {
+            color: #C135A2;
+        }
+        .social-link-footer i {
+            margin-right: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="text-align: center;"> ⚲ 畢業前の回憶</h1>
+    
+    <div class="menu-container">
+        <h2>目錄</h2>
+        <p class="menu-link-item">☻ <a class="menu-link" href="#memories">喜歡的照片和影片</a></p>
+        <p class="menu-link-item">☻ <a class="menu-link" href="#ranking">畢聯會「最X」排行榜</a></p>
+        <p class="menu-link-item">☻ <a class="menu-link" href="#finale">終點線：後來的我們</a></p>
+    </div>
+
+
+    <h3 id="memories" class="content-header">喜歡的照片和影片</h3>
+    <p>◇ Picture</p>
+    <p>畢業前最開心的一段時間就是待在畢聯會，跟大家一起籌辦畢業典禮，看著高三的同學們及師長露出開心的笑容，便讓我與畢聯會成員們感到十分欣慰。</p>
+    <img src="https://instagram.ftpe13-1.fna.fbcdn.net/v/t1.15752-9/566474249_25270489755889596_6174921856131375495_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=0024fc&_nc_ohc=7KTGYq6WkwgQ7kNvwETOeY9&_nc_oc=Adl9MjTJWpHTNigEtglBaMdayWN33_VSZtj6KWM2edxA9C6MY8clIu67US0UrdS4Y1-Ls_wiggFzDVBImj8sx8J7&_nc_zt=23&_nc_ht=instagram.ftpe13-1.fna&oh=03_Q7cD3gGQ0tZgMfH3aspnGN_9TOldpemH1KHbgo3QzOoyiMmpqQ&oe=69187DA7" style="width:50%; max-width: 400px; display: block; margin: 10px 0;">
+    
+    <p>◇ Video</p>
+    <p>「未完待續」這首歌是我們會長自己作詞作曲的歌，講述著高中三年的點點滴滴，在畢業典禮上播放時，真的將我們拉回每個畫面裡。</p>
+    <iframe width="400" height="300" src="https://www.youtube.com/embed/gPsFcjqciu0?list=RDgPsFcjqciu0" title="沙鹿高工第71屆畢業歌創作《未完待續To be Continued》Official Music Video 正式版" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+
+    <h3 id="ranking" class="content-header">畢聯會「最X」排行榜</h3>
+
+    <div id="plot_late" style="width:100%;max-width:700px; margin-bottom: 40px;"></div>
+    <div id="plot_sleep" style="width:100%;max-width:700px; margin-bottom: 40px;"></div>
+    <div id="plot_slow_eater" style="width:100%;max-width:700px; margin-bottom: 40px;"></div>
+
+
+    <h3>終點線：後來的我們</h3>
+    <div id="finale" class="ending-section content-header">
+        <h3 class="ending-title">我們行不行 絕對沒問題</h3>
+
+        <div class="farewell-text">
+            
+            <h3>「這不是結束，這是下一篇章的開場白。」</h3>
+            <p>
+                我們在高中階段最後一個月，認識了彼此，因為有相同目標，所以我們互相扶持，度過許多精彩瞬間，謝謝你們讓我找到依靠。雖然現在是終點，但我們知道，這只是下一段冒險的起點。勿忘初心，各自精彩。</p>
+            <p>我們在世界的各個角落，「未完待續...」</p>
+        </div>
+
+        <p class="signature">— 獻給柒壹畢聯的每一位，並致未來的自己。</p>
+        
+        <div class="to-be-continued">
+            【 The Finish Line: To Be Continued... 】
+        </div>
+    </div> 
+    
+    <div class="social-link-footer">
+        <p>看看我們的日常：</p>
+        <a href="https://www.instagram.com/slvs_71st.graduate/" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i> 柒壹の秘密基地 (@slvs_71st.graduate)
+        </a>
+    </div>
+
+
+    <script>
+    // --- 1. 最常遲到排行榜 ---
+    const late_names = ["準恩", "雲煙", "李汶字", "7文", "其他"];
+    const late_counts = [30, 18, 24, 15, 8]; 
+
+    const data_late = [{
+        x: late_names,
+        y: late_counts,
+        type: "bar",
+        // 修改為您指定的第一個顏色
+        marker: {color: "rgb(202, 195, 187)"} 
+    }];
+
+    const layout_late = {
+        title: "🥇 柒壹畢聯成員遲到次數",
+        xaxis: {title: "同學姓名"},
+        yaxis: {title: "遲到次數 (次)"}
+    };
+
+    // --- 2. 柒壹畢聯最常在睡覺排行榜 ---
+    const sleep_names = ["騰騰", "新北", "迴紋針", "小蜜蜂", "其他"];
+    const sleep_hours = [150, 30, 80, 50, 40]; 
+
+    const data_sleep = [{
+        x: sleep_names,
+        y: sleep_hours,
+        type: "bar",
+        // 修改為您指定的第二個顏色
+        marker: {color: "rgb(183, 176, 166)"} 
+    }];
+
+    const layout_sleep = {
+        title: "🥇 柒壹畢聯之最常睡覺的人",
+        xaxis: {title: "同學姓名"},
+        yaxis: {title: "累積時數 (小時)"}
+    };
+
+    // --- 3. 柒壹畢聯吃飯最慢排行榜 ---
+    const eater_names = ["新北", "準恩", "雲煙", "紀小瀚", "其他"];
+    const eater_minutes = [60, 45, 35, 25, 20]; 
+
+    const data_slow_eater = [{
+        x: eater_names,
+        y: eater_minutes,
+        type: "bar",
+        // 修改為您指定的第一個顏色
+        marker: {color: "rgb(197, 184, 165)"} 
+    }];
+
+    const layout_slow_eater = {
+        title: "🥇 柒壹畢聯之吃飯最慢的人",
+        xaxis: {title: "同學姓名"},
+        yaxis: {title: "吃飯時間 "}
+    };
+
+    // --- 繪製圖表與響應式設定 ---
+    function drawPlots() {
+        Plotly.newPlot("plot_late", data_late, layout_late, {responsive: true});
+        Plotly.newPlot("plot_sleep", data_sleep, layout_sleep, {responsive: true});
+        Plotly.newPlot("plot_slow_eater", data_slow_eater, layout_slow_eater, {responsive: true});
+    }
+
+    // 首次載入時繪製圖表
+    drawPlots();
+
+    // 監聽視窗大小改變事件，重新繪製圖表以響應式調整
+    window.addEventListener('resize', function() {
+        Plotly.relayout('plot_late', {width: document.getElementById('plot_late').offsetWidth});
+        Plotly.relayout('plot_sleep', {width: document.getElementById('plot_sleep').offsetWidth});
+        Plotly.relayout('plot_slow_eater', {width: document.getElementById('plot_slow_eater').offsetWidth});
+    });
+
+    </script>
+
+</body>
+</html>
